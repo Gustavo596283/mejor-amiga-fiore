@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Alma Gemela - Mi Mejor Amiga</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fondo de partículas mágicas -->
+    <div class="particles-bg" id="particlesBackground"></div>
+    <div class="stars-bg" id="starsBackground"></div>
+    
+    <div class="container">
+        <!-- Pantalla inicial con efectos -->
+        <div id="welcome-screen" class="welcome-wrapper">
+            <div class="magical-circle">
+                <div class="rotating-hearts">
+                    <span class="heart-orbit">💝</span>
+                    <span class="heart-orbit">✨</span>
+                    <span class="heart-orbit">🌟</span>
+                    <span class="heart-orbit">💖</span>
+                </div>
+                <div class="center-gem">💎</div>
+            </div>
+            
+            <h1 class="magical-title">
+                <span class="word">Para</span>
+                <span class="word">Mi</span>
+                <span class="word">Alma</span>
+                <span class="word">Gemela</span>
+            </h1>
+            
+            <div class="subtitle-container">
+                <p class="magical-subtitle">La Persona Más Especial de Mi Universo</p>
+                <div class="sparkle-line"></div>
+            </div>
+            
+            <div class="input-container">
+                <div class="input-glow"></div>
+                <input type="text" class="magical-input" id="friendNameInput" placeholder="✨ Escribe tu nombre, mi estrella ✨">
+            </div>
+            
+            <button class="magical-btn" onclick="showContent()">
+                <span class="btn-text">Descubrir Magia</span>
+                <div class="btn-sparkles">
+                    <span>✨</span>
+                    <span>💫</span>
+                    <span>⭐</span>
+                    <span>🌟</span>
+                </div>
+            </button>
+            
+            <p class="footer-text">
+                <span class="shimmer">Creado con amor infinito para ti</span>
+            </p>
+        </div>
+
+        <!-- Contenido principal mejorado -->
+        <div id="main-content" class="content-section">
+            <div class="navigation-premium">
+                <button class="nav-btn-premium" id="prevBtn" onclick="previousSection()">
+                    <span class="nav-icon">←</span>
+                    <span class="nav-text">Anterior</span>
+                </button>
+                
+                <div class="section-indicator">
+                    <span class="current-section" id="sectionNumber">1</span>
+                    <div class="section-dots">
+                        <span class="dot active" data-section="1"></span>
+                        <span class="dot" data-section="2"></span>
+                        <span class="dot" data-section="3"></span>
+                        <span class="dot" data-section="4"></span>
+                        <span class="dot" data-section="5"></span>
+                        <span class="dot" data-section="6"></span>
+                        <span class="dot" data-section="7"></span>
+                    </div>
+                    <span class="total-sections">7</span>
+                </div>
+                
+                <button class="nav-btn-premium" id="nextBtn" onclick="nextSection()">
+                    <span class="nav-text">Siguiente</span>
+                    <span class="nav-icon">→</span>
+                </button>
+            </div>
+
+            <!-- Sección 1: Mensaje de apertura -->
+            <div class="section" id="section1">
+                <div class="premium-card card-type-1">
+                    <div class="card-header">
+                        <div class="section-icon-premium">💝</div>
+                        <h2 class="section-title-premium">Mi Querida amiga Alma Gemela 💝FIORE💝</h2>
+                        <div class="title-underline"></div>
+                    </div>
+                    <div class="card-content">
+                        <p class="premium-text">
+                            En este momento en que siento que te estás alejando de mí, mi corazón no puede 
+                            quedarse en silencio. Eres mucho más que una amiga para mí, eres mi confidente, 
+                            mi cómplice, mi hermana elegida. Antes de que tomes cualquier decisión, 
+                            quiero que conozcas la verdad de mi corazón...
+                        </p>
+                        <div class="floating-hearts-mini">
+                            <span>💕</span>
+                            <span>✨</span>
+                            <span>💖</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección 2: Galería de recuerdos -->
+            <div class="section" id="section2" style="display: none;">
+                <div class="premium-card card-type-2">
+                    <div class="card-header">
+                        <div class="section-icon-premium">🌈</div>
+                        <h2 class="section-title-premium">Nuestra Historia Mágica</h2>
+                        <div class="title-underline"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="memory-gallery">
+                            <div class="main-photo">
+                                <!-- Aquí es donde van las imágenes -->
+                                <img src="img/img 01.jpeg " alt="Nuestros momentos" class="gallery-photo">
+                                <div class="photo-placeholder">
+                                    <span class="placeholder-emoji">📸</span>
+                                    <p>Aquí va nuestra foto favorita</p>
+                                </div>
+                                <div class="photo-frame-effect"></div>
+                            </div>
+                            <div class="memory-thumbnails">
+                                <div class="thumb-photo">🌟</div>
+                                <div class="thumb-photo">💫</div>
+                                <div class="thumb-photo">✨</div>
+                            </div>
+                        </div>
+                        <p class="premium-text">
+                            Cada momento vivido contigo ha sido un regalo. Desde aquella primera vez que 
+                            conectamos hasta todas las aventuras que hemos compartido. Estos recuerdos 
+                            son tesoros que llevo en mi alma y que me hacen sonreír incluso en los días grises.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección 3: Cualidades especiales -->
+            <div class="section" id="section3" style="display: none;">
+                <div class="premium-card card-type-3">
+                    <div class="card-header">
+                        <div class="section-icon-premium">⭐</div>
+                        <h2 class="section-title-premium">Tu Luz Especial</h2>
+                        <div class="title-underline"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="qualities-constellation">
+                            <div class="quality-star" data-quality="sonrisa">
+                                <div class="star-icon">😊</div>
+                                <div class="star-label">Tu Sonrisa</div>
+                                <div class="star-desc">Que ilumina mis días más oscuros</div>
+                            </div>
+                            <div class="quality-star" data-quality="corazon">
+                                <div class="star-icon">💖</div>
+                                <div class="star-label">Tu Corazón</div>
+                                <div class="star-desc">Tan puro y lleno de amor</div>
+                            </div>
+                            <div class="quality-star" data-quality="apoyo">
+                                <div class="star-icon">🤗</div>
+                                <div class="star-label">Tu Apoyo</div>
+                                <div class="star-desc">Siempre incondicional</div>
+                            </div>
+                            <div class="quality-star" data-quality="esencia">
+                                <div class="star-icon">✨</div>
+                                <div class="star-label">Tu Esencia</div>
+                                <div class="star-desc">Única e irreemplazable</div>
+                            </div>
+                        </div>
+                        <p class="premium-text">
+                            Estas son solo algunas de las miles de razones por las que eres tan especial para mí.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección 4: Carta del corazón -->
+            <div class="section" id="section4" style="display: none;">
+                <div class="premium-card card-type-4">
+                    <div class="card-header">
+                        <div class="section-icon-premium">💌</div>
+                        <h2 class="section-title-premium">Carta de Mi Corazón</h2>
+                        <div class="title-underline"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="letter-container">
+                            <div class="letter-paper">
+                                <div class="letter-header">Para ti, mi alma gemela 💕</div>
+                                <div class="letter-content">
+                                    <p>Mi querida amiga,</p>
+                                    <p>
+                                        Sé que las cosas han estado tensas entre nosotras últimamente, 
+                                        y sé que estás considerando alejarte. Mi corazón se rompe solo 
+                                        de pensarlo. Si he hecho algo mal, si no he sido la amiga que 
+                                        mereces, te pido perdón desde lo más profundo de mi ser.
+                                    </p>
+                                    <p>
+                                        No quiero perderte. Eres demasiado importante para mí. 
+                                        Eres mi persona, mi refugio, mi alegría.
+                                    </p>
+                                    <div class="letter-signature">
+                                        Con todo mi amor,<br>
+                                        <span class="signature">Tu mejor amiga para siempre 💝</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección 5: Promesas del alma -->
+            <div class="section" id="section5" style="display: none;">
+                <div class="premium-card card-type-5">
+                    <div class="card-header">
+                        <div class="section-icon-premium">🤝</div>
+                        <h2 class="section-title-premium">Mis Promesas Sagradas</h2>
+                        <div class="title-underline"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="promises-container">
+                            <div class="promise-item" data-delay="0">
+                                <div class="promise-icon">💖</div>
+                                <div class="promise-text">Prometo escucharte siempre con el corazón abierto</div>
+                            </div>
+                            <div class="promise-item" data-delay="1">
+                                <div class="promise-icon">🌟</div>
+                                <div class="promise-text">Prometo estar ahí en tus momentos más oscuros</div>
+                            </div>
+                            <div class="promise-item" data-delay="2">
+                                <div class="promise-icon">🤗</div>
+                                <div class="promise-text">Prometo celebrar tus triunfos como si fueran míos</div>
+                            </div>
+                            <div class="promise-item" data-delay="3">
+                                <div class="promise-icon">✨</div>
+                                <div class="promise-text">Prometo ser la amiga que siempre has merecido</div>
+                            </div>
+                        </div>
+                        <button class="magic-surprise-btn" onclick="showSurprise()">
+                            <span class="btn-sparkle">✨</span>
+                            <span>Revelar Sorpresa Mágica</span>
+                            <span class="btn-sparkle">✨</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección 6: Galería de emociones -->
+            <div class="section" id="section6" style="display: none;">
+                <div class="premium-card card-type-6">
+                    <div class="card-header">
+                        <div class="section-icon-premium">🎭</div>
+                        <h2 class="section-title-premium">Lo Que Siento</h2>
+                        <div class="title-underline"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="emotion-gallery">
+                            <div class="emotion-photo">
+                                <img src="img/img 05.jpeg" alt="Momento especial" class="gallery-photo">
+                                <div class="photo-placeholder">
+                                    <span class="placeholder-emoji">💝</span>
+                                    <p>Un momento que atesoro</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="emotion-text">
+                            <p class="premium-text">
+                                Cuando pienso en perderte, mi mundo se vuelve gris. Eres el color en mis días, 
+                                la risa en mis silencios, la fuerza en mis debilidades. No sé quién sería sin 
+                                tu amistad. No quiero averiguarlo nunca.
+                            </p>
+                            <div class="emotion-hearts">
+                                <span class="floating-heart" style="--delay: 0s">💕</span>
+                                <span class="floating-heart" style="--delay: 0.5s">💖</span>
+                                <span class="floating-heart" style="--delay: 1s">💝</span>
+                                <span class="floating-heart" style="--delay: 1.5s">✨</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección 7: Mensaje final épico -->
+            <div class="section" id="section7" style="display: none;">
+                <div class="final-card">
+                    <div class="final-background">
+                        <div class="final-stars"></div>
+                        <div class="final-glow"></div>
+                    </div>
+                    <div class="final-content">
+                        <div class="final-icon">👭</div>
+                        <h1 class="final-title">Por Favor, No Te Vayas</h1>
+                        <div class="final-message">
+                            <p class="final-text">
+                                Eres mi hermana del alma, mi confidente eterna, mi compañera de aventuras. 
+                                La vida simplemente no es igual sin ti. Sé que podemos superar cualquier 
+                                obstáculo juntas, como siempre lo hemos hecho.
+                            </p>
+                            <div class="final-photo-frame">
+                                <img src="img/img 04.jpeg" alt="Para siempre amigas" class="gallery-photo">
+                                <div class="photo-placeholder">
+                                    <span class="placeholder-emoji">🌟</span>
+                                    <p>Nuestra amistad eterna</p>
+                                </div>
+                            </div>
+                            <p class="final-promise">
+                                Dame una oportunidad más. Te prometo que haré todo lo posible por ser 
+                                la amiga que mereces. Porque tú... tú eres irreemplazable.
+                            </p>
+                        </div>
+                        <div class="final-signature">
+                            <span class="signature-text">Para siempre tu mejor amiga</span>
+                            <div class="signature-hearts">💝✨💖</div>
+                        </div>
+                        <button class="return-btn" onclick="resetApp()">
+                            <span>💫 Volver al Inicio 💫</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/js.js"></script>
+</body>
+</html>
